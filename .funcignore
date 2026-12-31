@@ -1,0 +1,9 @@
+.git*
+.vscode
+.venv
+.python_packages
+__pycache__
+.pytest_cache
+local.settings.json
+tests
+requirements-dev.txt
